@@ -67,19 +67,13 @@ These are selected projects I'm developing or exploring. I'll link individual re
 | **DocAuto** | Document automation | Desktop tool for organizing files and automating common document workflows. |
 | **Kash Business** | Retail business software | Business platform focused on billing workflows, payment-history tracking and business operations. |
 
-## GitHub activity
+## GitHub analytics
 
 <div align="center">
 
-<a href="https://github.com/harshnayan18">
-  <img width="100%" src="https://ghchart.rshah.org/409ba5/harshnayan18" alt="Harsh Nayan's GitHub contribution graph" />
-</a>
+<img width="100%" src="assets/github-stats.svg" alt="Unified GitHub analytics: contributions, commits, private contributions, streaks and public repository languages" />
 
-<p>
-  <a href="https://github.com/harshnayan18?tab=repositories">Explore repositories</a>
-  ·
-  <a href="https://github.com/harshnayan18?tab=overview">View contribution activity</a>
-</p>
+<sub>Automatically refreshed daily using GitHub Actions · Contribution data from GitHub GraphQL · Language totals cover public repositories.</sub>
 
 </div>
 
