@@ -110,12 +110,12 @@
    <path d="M24 53H190" stroke="#1c6f9d" stroke-width="4" stroke-opacity=".55"/>
    <path d="M24 53H135" stroke="#11d7ef" stroke-width="4"><animate attributeName="stroke-dasharray" values="20 180;130 180;75 180;20 180" dur="4s" repeatCount="indefinite"/></path>
   </g>
-  <g transform="translate(1350 207)">
-   <rect width="220" height="70" rx="13" fill="#071a36" fill-opacity=".99" stroke="#7653d8" stroke-width="2"/>
-   <circle cx="28" cy="27" r="7" fill="#bd72ff"/>
-   <text x="48" y="33" fill="#eee5ff" font-size="17" letter-spacing="2">MODEL CORE</text>
-   <path d="M24 53H190" stroke="#59449a" stroke-width="4" stroke-opacity=".55"/>
-   <path d="M24 53H130" stroke="#a86cff" stroke-width="4"><animate attributeName="stroke-dasharray" values="15 180;110 180;65 180;15 180" dur="4.8s" repeatCount="indefinite"/></path>
+  <g transform="translate(1380 207)">
+   <rect width="200" height="70" rx="13" fill="#071a36" fill-opacity=".99" stroke="#7653d8" stroke-width="2"/>
+   <circle cx="25" cy="27" r="7" fill="#bd72ff"/>
+   <text x="43" y="33" fill="#eee5ff" font-size="15" letter-spacing="1.5">MODEL CORE</text>
+   <path d="M22 53H178" stroke="#59449a" stroke-width="4" stroke-opacity=".55"/>
+   <path d="M22 53H122" stroke="#a86cff" stroke-width="4"><animate attributeName="stroke-dasharray" values="15 160;100 160;60 160;15 160" dur="4.8s" repeatCount="indefinite"/></path>
   </g>
   <g transform="translate(890 405)">
    <rect width="220" height="70" rx="13" fill="#071a36" fill-opacity=".98" stroke="#168b98" stroke-width="2"/>
