@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".55" stop-color="#071832"/><stop offset="1" stop-color="#15113a"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#08d9f5"/><stop offset=".55" stop-color="#397dff"/><stop offset="1" stop-color="#a45bff"/></linearGradient>
+ <linearGradient id="wave"><stop stop-color="#a45bff"/><stop offset=".5" stop-color="#08d9f5"/><stop offset="1" stop-color="#397dff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#087dff" stop-opacity=".32"/><stop offset="1" stop-color="#087dff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7aaeff" stroke-opacity=".09"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
+<ellipse cx="1240" cy="250" rx="410" ry="310" fill="url(#halo)"/>
+<!-- technical frame and circuit traces -->
+<path d="M26 100L95 28H1505L1574 100V420L1505 492H95L26 420Z" fill="none" stroke="url(#neon)" stroke-opacity=".48" stroke-width="2"/>
+<path d="M0 80H460L520 20H900M0 95H450L510 35H900M820 520L920 420H1600" fill="none" stroke="#4b8bff" stroke-opacity=".22" stroke-width="2"/>
+<path d="M0 250H660M0 265H660M960 0V520M980 0V520" stroke="#55bfff" stroke-opacity=".11" fill="none"/>
+<!-- left title plate -->
+<g transform="translate(100 92)">
+ <path d="M0 0H760L785 25V62L760 87H0L-20 67V20Z" fill="#071a36" fill-opacity=".92" stroke="#1766b9" stroke-width="2"/>
+ <path d="M0 0H760" stroke="url(#neon)" stroke-width="3"/>
+ <g transform="translate(22 20)" stroke="#17ddf5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M15 0L0 13L15 26M38 0L53 13L38 26M31 -3L22 29"/>
+ </g>
+ <text x="92" y="54" fill="#dff7ff" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="6">AI  •  SOFTWARE  •  ENGINEERING</text>
+ <path d="M785 44H905L930 20H1030" fill="none" stroke="url(#neon)" stroke-width="3"/>
+ <circle cx="930" cy="20" r="5" fill="#41e5ff"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+<!-- main headline -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="100" y="250" fill="#f5f8ff" font-size="69" font-weight="700" letter-spacing="-1">Building the future</text>
+ <text x="100" y="328" fill="#4bdaf7" font-size="66" font-weight="700" letter-spacing="-1">with AI and engineering.</text>
+ <path d="M104 355H760" stroke="#0d7db4" stroke-opacity=".45" stroke-width="4"/>
+ <path d="M104 355H370" stroke="url(#neon)" stroke-width="5" filter="url(#blur)"/>
+ <path d="M104 355H370" stroke="#20e2ff" stroke-width="3"><animate attributeName="stroke-dasharray" values="0 700;280 700;0 700" dur="4s" repeatCount="indefinite"/></path>
+</g>
+<!-- process row with distinct icon tiles -->
+<g font-family="Arial,Helvetica,sans-serif" transform="translate(105 400)">
+ <g transform="translate(0 0)">
+  <path d="M0 0L20 -11L40 0L20 11Z M0 9L20 20L40 9 M0 18L20 29L40 18" fill="none" stroke="#17dff5" stroke-width="3" stroke-linejoin="round"/>
+  <text x="58" y="18" fill="#e2f4ff" font-size="22" letter-spacing="3">LEARN</text>
+ </g>
+ <path d="M225 -15V35" stroke="#2876b9" stroke-opacity=".5"/>
+ <g transform="translate(260 0)" stroke="#17dff5" stroke-width="3" fill="none" stroke-linejoin="round">
+  <path d="M15 -11L0 0L15 11M38 -11L53 0L38 11M31 -14L22 14"/>
+  <text x="72" y="18" fill="#e2f4ff" stroke="none" font-size="22" letter-spacing="3">BUILD</text>
+ </g>
+ <path d="M465 -15V35" stroke="#2876b9" stroke-opacity=".5"/>
+ <g transform="translate(500 0)" stroke="#17dff5" stroke-width="3" fill="none" stroke-linejoin="round">
+  <path d="M8 -16H32M14 -16V-3L2 20Q0 26 8 26H32Q40 26 38 20L26 -3V-16M8 13H32"/>
+  <text x="62" y="18" fill="#e2f4ff" stroke="none" font-size="22" letter-spacing="3">TEST</text>
+ </g>
+ <path d="M680 -15V35" stroke="#2876b9" stroke-opacity=".5"/>
+ <g transform="translate(715 0)" stroke="#17dff5" stroke-width="3" fill="none" stroke-linejoin="round">
+  <path d="M0 18L18 0L33 -5L28 10L10 28L0 18Z M17 1L27 11M5 23L-2 30"/>
+  <text x="58" y="18" fill="#e2f4ff" stroke="none" font-size="22" letter-spacing="3">DEPLOY</text>
+ </g>
+</g>
+<!-- animated particle wave, adding visual weight to the left without crowding text -->
+<path d="M0 475C150 390 260 515 420 455S650 410 790 475" fill="none" stroke="url(#wave)" stroke-width="2" stroke-opacity=".55"/>
+<path d="M0 475C150 390 260 515 420 455S650 410 790 475" fill="none" stroke="url(#wave)" stroke-width="11" stroke-opacity=".18" filter="url(#blur)"/>
+<path d="M0 475C150 390 260 515 420 455S650 410 790 475" fill="none" stroke="#47dfff" stroke-width="2" stroke-dasharray="2 9"><animate attributeName="stroke-dashoffset" from="0" to="-88" dur="3s" repeatCount="indefinite"/></path>
+<g fill="#4be5ff"><circle cx="160" cy="454" r="3"><animate attributeName="cy" values="454;442;454" dur="2s" repeatCount="indefinite"/></circle><circle cx="440" cy="454" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="700" cy="452" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle></g>
+<!-- RIGHT SIDE: reference-matched animated orbital AI processor -->
+<g id="right-ai-visual">
+ <g transform="translate(1240 258)">
+  <circle r="190" fill="none" stroke="#1c6baf" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle r="155" fill="none" stroke="#1cbfe8" stroke-opacity=".62" stroke-width="2" stroke-dasharray="2 12"/>
+  <circle r="155" fill="none" stroke="#1cbfe8" stroke-opacity=".25" stroke-width="1" stroke-dasharray="1 24"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="45s" repeatCount="indefinite"/></circle>
+  <!-- orbital paths matching the reference image -->
+  <ellipse rx="260" ry="112" fill="none" stroke="#477eff" stroke-width="3" stroke-opacity=".95" transform="rotate(-8)">
+   <animateTransform attributeName="transform" type="rotate" from="-8" to="352" dur="28s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="130" ry="250" fill="none" stroke="#348eff" stroke-width="3" stroke-opacity=".95" transform="rotate(24)">
+   <animateTransform attributeName="transform" type="rotate" from="24" to="384" dur="34s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="130" ry="250" fill="none" stroke="#9a60ff" stroke-width="3" stroke-opacity=".9" transform="rotate(-27)">
+   <animateTransform attributeName="transform" type="rotate" from="-27" to="333" dur="39s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- glowing orbit nodes -->
+  <circle r="5" fill="#47e9ff"><animateMotion dur="8s" repeatCount="indefinite" path="M0,-250 C180,-170 245,0 0,250 C-180,170 -245,0 0,-250"/></circle>
+  <circle r="5" fill="#9c6aff"><animateMotion dur="10s" repeatCount="indefinite" path="M-260,0 C-120,-160 120,-160 260,0 C120,160 -120,160 -260,0"/></circle>
+  <!-- circular loading core with the processor chip contained inside -->
+  <circle r="108" fill="#06152f" fill-opacity=".88" stroke="#1d4c88" stroke-opacity=".55" stroke-width="3"/>
+  <circle r="98" fill="none" stroke="#1b4c85" stroke-width="7" stroke-opacity=".45"/>
+  <circle r="98" fill="none" stroke="url(#neon)" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="150 466" transform="rotate(-90)">
+    <animate attributeName="stroke-dasharray" values="90 526;245 371;90 526" dur="3.8s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" from="-90" to="270" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="83" fill="none" stroke="#53dfff" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="2 8">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="-62" y="-62" width="124" height="124" rx="22" fill="#071a38" stroke="#548cff" stroke-width="3"/>
+  <rect x="-49" y="-49" width="98" height="98" rx="15" fill="#0b2144" stroke="#a06cff" stroke-width="2.5"/>
+  <rect x="-39" y="-39" width="78" height="78" rx="9" fill="#071a35" stroke="#2b9dce" stroke-opacity=".75" stroke-width="2"/>
+  <g stroke="#43d8f5" stroke-width="3.5" stroke-linecap="round" fill="none">
+   <path d="M-25 -22H25M-25 -6H-5M7 -6H25M-25 10H25M-18 25V35M0 25V35M18 25V35"/>
+   <path d="M-39 -25H-48M-39 0H-48M-39 25H-48M39 -25H48M39 0H48M39 25H48"/>
+  </g>
+  <circle r="4" fill="#4de5ff" opacity=".85">
+    <animate attributeName="r" values="3;6;3" dur="1.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".45;1;.45" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+ </g>
+ <!-- fixed status panels arranged like the supplied reference -->
+ <g font-family="Arial,Helvetica,sans-serif">
+  <g transform="translate(905 112)">
+   <rect width="220" height="70" rx="13" fill="#071a36" fill-opacity=".98" stroke="#2868b7" stroke-width="2"/>
+   <circle cx="28" cy="27" r="7" fill="#19d9f2"/>
+   <text x="48" y="33" fill="#e3f4ff" font-size="17" letter-spacing="2">DATA INPUT</text>
+   <path d="M24 53H190" stroke="#1c6f9d" stroke-width="4" stroke-opacity=".55"/>
+   <path d="M24 53H135" stroke="#11d7ef" stroke-width="4"><animate attributeName="stroke-dasharray" values="20 180;130 180;75 180;20 180" dur="4s" repeatCount="indefinite"/></path>
+  </g>
+  <g transform="translate(1380 207)">
+   <rect width="200" height="70" rx="13" fill="#071a36" fill-opacity=".99" stroke="#7653d8" stroke-width="2"/>
+   <circle cx="25" cy="27" r="7" fill="#bd72ff"/>
+   <text x="43" y="33" fill="#eee5ff" font-size="15" letter-spacing="1.5">MODEL CORE</text>
+   <path d="M22 53H178" stroke="#59449a" stroke-width="4" stroke-opacity=".55"/>
+   <path d="M22 53H122" stroke="#a86cff" stroke-width="4"><animate attributeName="stroke-dasharray" values="15 160;100 160;60 160;15 160" dur="4.8s" repeatCount="indefinite"/></path>
+  </g>
+  <g transform="translate(890 405)">
+   <rect width="220" height="70" rx="13" fill="#071a36" fill-opacity=".98" stroke="#168b98" stroke-width="2"/>
+   <circle cx="28" cy="27" r="7" fill="#1be0c8"/>
+   <text x="48" y="33" fill="#d8fff9" font-size="17" letter-spacing="2">BUILD / SHIP</text>
+   <path d="M24 53H190" stroke="#176b72" stroke-width="4" stroke-opacity=".6"/>
+   <path d="M24 53H145" stroke="#17d8ca" stroke-width="4"><animate attributeName="stroke-dasharray" values="20 180;135 180;85 180;20 180" dur="4.4s" repeatCount="indefinite"/></path>
+  </g>
+ </g>
+ <g fill="#b9d6f4" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="3" opacity=".86">
+  <text x="1080" y="72">NEURAL COMPUTE / 01</text>
+  <text x="1405" y="465">SYSTEM ONLINE</text>
+  <text x="925" y="505">MODEL PIPELINE</text>
+ </g>
+ <path d="M1370 471H1500" stroke="#1c5b96" stroke-width="2"/>
+ <path d="M1450 471H1500" stroke="#15d9ef" stroke-width="3"><animate attributeName="stroke-dasharray" values="0 50;50 50;0 50" dur="3s" repeatCount="indefinite"/></path>
+ <g fill="#20dff5">
+  <circle cx="1510" cy="130" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="790" cy="420" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+ </g>
+</g>
+</svg>
