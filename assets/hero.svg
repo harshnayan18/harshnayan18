@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050916"/><stop offset=".52" stop-color="#0b1631"/><stop offset="1" stop-color="#17123b"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3ce7ff"/><stop offset=".48" stop-color="#638cff"/><stop offset="1" stop-color="#bd70ff"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#2adfff" stop-opacity=".25"/><stop offset="1" stop-color="#2adfff" stop-opacity="0"/></radialGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
- <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#78aaff" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".55" stop-color="#071832"/><stop offset="1" stop-color="#15113a"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#08d9f5"/><stop offset=".55" stop-color="#397dff"/><stop offset="1" stop-color="#a45bff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#087dff" stop-opacity=".32"/><stop offset="1" stop-color="#087dff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7aaeff" stroke-opacity=".11"/></pattern>
 </defs>
 <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
-<ellipse cx="1200" cy="250" rx="440" ry="310" fill="url(#aura)"/>
-<path d="M0 440H1600M0 470H1600" stroke="url(#cyan)" stroke-opacity=".16"/>
-<g opacity=".25" stroke="#5d9bff" fill="none">
- <path d="M0 90H740L820 10H1060M0 110H690L770 30H1050M0 130H650L730 50H1020"/>
- <path d="M930 520V420L1010 340H1600M1000 520V450L1080 370H1600"/>
+<path d="M0 80H460L520 20H900M0 95H450L510 35H900M820 520L920 420H1600" fill="none" stroke="#4b8bff" stroke-opacity=".2" stroke-width="2"/>
+<ellipse cx="1240" cy="250" rx="410" ry="310" fill="url(#halo)"/>
+<path d="M26 100L95 28H1505L1574 100V420L1505 492H95L26 420Z" fill="none" stroke="url(#neon)" stroke-opacity=".7" stroke-width="2"/>
+<path d="M40 110L105 42H1495L1560 110V410L1495 478H105L40 410Z" fill="none" stroke="#64cfff" stroke-opacity=".16"/>
+<g opacity=".35" stroke="#55bfff" fill="none"><path d="M0 250H650M0 265H650M960 0V520M980 0V520"/><path d="M880 0L830 50H620M1600 320H1450L1390 380"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="104" y="124" fill="#8beaff" font-size="20" letter-spacing="7">AI  •  SOFTWARE  •  ENGINEERING</text>
+ <rect x="103" y="151" width="5" height="30" rx="2" fill="#16dff5"/>
+ <text x="100" y="244" fill="#f4f8ff" font-size="68" font-weight="700">Building the future</text>
+ <text x="100" y="322" fill="#48d9f6" font-size="68" font-weight="700">with AI and engineering.</text>
+ <path d="M105 350H760" stroke="#0edbf5" stroke-opacity=".25" stroke-width="2"/>
+ <path d="M105 350H420" stroke="url(#neon)" stroke-width="3"><animate attributeName="stroke-dasharray" values="0 700;320 700;0 700" dur="5s" repeatCount="indefinite"/></path>
+ <text x="105" y="405" fill="#d9eaff" font-size="21" letter-spacing="5">LEARN</text><text x="235" y="405" fill="#20d9f5" font-size="23">/</text>
+ <text x="275" y="405" fill="#d9eaff" font-size="21" letter-spacing="5">BUILD</text><text x="410" y="405" fill="#20d9f5" font-size="23">/</text>
+ <text x="450" y="405" fill="#d9eaff" font-size="21" letter-spacing="5">TEST</text><text x="560" y="405" fill="#20d9f5" font-size="23">/</text>
+ <text x="600" y="405" fill="#d9eaff" font-size="21" letter-spacing="5">DEPLOY</text>
 </g>
-<g fill="#9ab8e9" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" opacity=".55">
- <text x="1080" y="58">NEURAL COMPUTE / 01</text><text x="1390" y="458">SYSTEM ONLINE</text><text x="950" y="490">MODEL PIPELINE</text>
-</g>
-<g transform="translate(1190 245)">
- <circle r="205" fill="none" stroke="#39dfff" stroke-opacity=".12" stroke-width="1"/>
- <circle r="178" fill="none" stroke="url(#cyan)" stroke-opacity=".55" stroke-dasharray="2 10" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="35s" repeatCount="indefinite"/></circle>
- <ellipse rx="245" ry="105" fill="none" stroke="url(#cyan)" stroke-width="2" opacity=".85" transform="rotate(-28)"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="22s" repeatCount="indefinite"/></ellipse>
- <ellipse rx="245" ry="105" fill="none" stroke="#8a8cff" stroke-width="1.5" opacity=".55" transform="rotate(58)"><animateTransform attributeName="transform" type="rotate" from="58" to="418" dur="28s" repeatCount="indefinite"/></ellipse>
- <circle r="120" fill="#0b1835" fill-opacity=".7" stroke="url(#cyan)" stroke-width="2"/>
- <circle r="103" fill="none" stroke="#79a8ff" stroke-opacity=".35" stroke-dasharray="3 8"/>
- <rect x="-70" y="-70" width="140" height="140" rx="22" fill="#0a1733" stroke="url(#cyan)" stroke-width="3"/>
- <rect x="-52" y="-52" width="104" height="104" rx="14" fill="#101f43" stroke="#6adfff" stroke-opacity=".45"/>
- <g stroke="#68ddff" stroke-width="3" stroke-linecap="round" opacity=".9">
-  <path d="M-28 -22H28M-28 -7H28M-28 8H28M-28 23H28"/><path d="M-22 -36V-52M0 -36V-52M22 -36V-52M-22 36V52M0 36V52M22 36V52M-36 -22H-52M-36 0H-52M-36 22H-52M36 -22H52M36 0H52M36 22H52"/>
+<!-- Holographic processor -->
+<g transform="translate(1240 250)">
+ <circle r="220" fill="none" stroke="#1b69ff" stroke-opacity=".25" stroke-width="2"/>
+ <circle r="195" fill="none" stroke="url(#neon)" stroke-dasharray="3 11" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/></circle>
+ <ellipse rx="250" ry="105" fill="none" stroke="url(#neon)" stroke-width="2" transform="rotate(-25)"><animateTransform attributeName="transform" type="rotate" from="-25" to="335" dur="24s" repeatCount="indefinite"/></ellipse>
+ <ellipse rx="250" ry="105" fill="none" stroke="#8a70ff" stroke-opacity=".75" stroke-width="2" transform="rotate(55)"><animateTransform attributeName="transform" type="rotate" from="55" to="415" dur="32s" repeatCount="indefinite"/></ellipse>
+ <circle r="126" fill="#06142e" stroke="#1bcfff" stroke-opacity=".5" stroke-width="2"/>
+ <path d="M-80 -50L0 -95L80 -50V50L0 95L-80 50Z" fill="#0b2145" stroke="#39dfff" stroke-width="3"/>
+ <path d="M-80 -50L0 -8L80 -50M0 -8V95" fill="none" stroke="#45cfff" stroke-opacity=".7" stroke-width="2"/>
+ <path d="M-64 -35L0 -68L64 -35V35L0 68L-64 35Z" fill="#102c58" stroke="#6caaff" stroke-width="2"/>
+ <text x="0" y="17" text-anchor="middle" fill="#8cf4ff" font-size="42" font-weight="700" font-family="Arial">AI</text>
+ <g stroke="#29dafa" stroke-width="3" stroke-linecap="round">
+  <path d="M-45 -85V-116M0 -98V-130M45 -85V-116M-45 85V116M0 98V130M45 85V116M-95 -40H-126M-105 0H-138M-95 40H-126M95 -40H126M105 0H138M95 40H126"/>
  </g>
- <circle cx="0" cy="0" r="9" fill="#65eaff"><animate attributeName="opacity" values=".4;1;.4" dur="1.8s" repeatCount="indefinite"/></circle>
- <g fill="#6ce7ff"><circle cx="-220" cy="-85" r="5"/><circle cx="205" cy="112" r="4"/><circle cx="40" cy="-205" r="4"/></g>
+ <g fill="#55e8ff"><circle cx="-126" cy="-116" r="5"/><circle cx="126" cy="116" r="5"/><circle cx="0" cy="-130" r="5"/></g>
 </g>
-<g transform="translate(895 95)" font-family="Arial,Helvetica,sans-serif">
- <rect width="178" height="62" rx="9" fill="#0b1935" fill-opacity=".92" stroke="#4f8dff" stroke-opacity=".5"/>
- <circle cx="22" cy="22" r="5" fill="#4ce5ff"/><text x="38" y="26" fill="#b9d8ff" font-size="12" letter-spacing="1.5">DATA INPUT</text><path d="M18 43H155" stroke="#4ce5ff" stroke-opacity=".45"/><path d="M18 43H110" stroke="#4ce5ff" stroke-width="2"/>
- <rect x="137" y="82" width="178" height="62" rx="9" fill="#0b1935" fill-opacity=".92" stroke="#8d7bff" stroke-opacity=".55"/>
- <circle cx="159" cy="104" r="5" fill="#b17bff"/><text x="175" y="108" fill="#d7c8ff" font-size="12" letter-spacing="1.5">MODEL CORE</text><path d="M155 125H294" stroke="#8d7bff" stroke-opacity=".45"/><path d="M155 125H250" stroke="#b17bff" stroke-width="2"/>
- <rect x="-5" y="300" width="178" height="62" rx="9" fill="#0b1935" fill-opacity=".92" stroke="#43d9d0" stroke-opacity=".55"/>
- <circle cx="17" cy="322" r="5" fill="#43d9d0"/><text x="33" y="326" fill="#b8fff4" font-size="12" letter-spacing="1.5">BUILD / SHIP</text><path d="M15 343H155" stroke="#43d9d0" stroke-opacity=".45"/><path d="M15 343H125" stroke="#43d9d0" stroke-width="2"/>
+<!-- Floating interface cards -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <g transform="translate(950 92)"><rect width="150" height="72" rx="10" fill="#0b2043" stroke="#278bff" stroke-width="2"/><text x="16" y="25" fill="#a9dfff" font-size="12" letter-spacing="2">CODE</text><path d="M20 47L37 34L54 47M70 36H126M70 48H112" fill="none" stroke="#45dfff" stroke-width="3"/></g>
+ <g transform="translate(1400 112)"><rect width="132" height="72" rx="10" fill="#111e48" stroke="#826aff" stroke-width="2"/><text x="14" y="24" fill="#d2caff" font-size="11" letter-spacing="1">ANALYTICS</text><path d="M22 55V42H38V55M52 55V32H68V55M82 55V20H98V55" fill="#7b8cff"/></g>
+ <g transform="translate(935 365)"><rect width="145" height="70" rx="10" fill="#0b2043" stroke="#20d6d1" stroke-width="2"/><text x="15" y="24" fill="#a9fff4" font-size="11" letter-spacing="1">DATA FLOW</text><path d="M18 48H48L60 36L75 52L92 36H126" fill="none" stroke="#35e5d6" stroke-width="2"/></g>
+ <g transform="translate(1410 350)"><rect width="122" height="70" rx="10" fill="#101c40" stroke="#8d72ff" stroke-width="2"/><text x="13" y="24" fill="#d8ccff" font-size="11" letter-spacing="1">NETWORK</text><circle cx="30" cy="48" r="5" fill="#9e85ff"/><circle cx="61" cy="39" r="5" fill="#9e85ff"/><circle cx="91" cy="53" r="5" fill="#9e85ff"/><path d="M30 48L61 39L91 53" stroke="#9e85ff" stroke-width="2" fill="none"/></g>
 </g>
-<g fill="#dff8ff" font-family="Arial,Helvetica,sans-serif">
- <text x="105" y="125" font-size="20" letter-spacing="7" fill="#73e4ff">AI  •  SOFTWARE  •  ENGINEERING</text>
- <text x="100" y="225" font-size="62" font-weight="700">Building the future</text>
- <text x="100" y="300" font-size="62" font-weight="700" fill="#7bdfff">with AI and engineering.</text>
- <text x="105" y="365" font-size="18" fill="#b7c9e8" letter-spacing="4">LEARN  /  BUILD  /  TEST  /  DEPLOY</text>
-</g>
-<g fill="none" stroke="url(#cyan)" stroke-width="2" opacity=".7">
- <path d="M105 405H600"/><path d="M105 405H300"><animate attributeName="stroke-dasharray" values="0 500;180 500;0 500" dur="4s" repeatCount="indefinite"/></path>
-</g>
-<g fill="#65eaff"><circle cx="740" cy="74" r="3"><animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/></circle><circle cx="1510" cy="90" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="810" cy="430" r="3"><animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/></circle></g>
-<path d="M0 24H1600" stroke="url(#cyan)" stroke-opacity=".35"/>
+<!-- particle wave -->
+<path d="M0 470Q220 390 420 470T840 455T1260 450T1600 460" fill="none" stroke="url(#neon)" stroke-opacity=".3" stroke-width="2"/>
+<g fill="#42dfff"><circle cx="720" cy="80" r="3"><animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/></circle><circle cx="850" cy="450" r="3"><animate attributeName="opacity" values="1;.1;1" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="1530" cy="270" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle></g>
 </svg>
