@@ -67,16 +67,19 @@ These are selected projects I'm developing or exploring. I'll link individual re
 | **DocAuto** | Document automation | Desktop tool for organizing files and automating common document workflows. |
 | **Kash Business** | Retail business software | Business platform focused on billing workflows, payment-history tracking and business operations. |
 
-## GitHub analytics
+## GitHub activity
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshnayan18&theme=tokyonight" alt="GitHub profile summary" />
+<a href="https://github.com/harshnayan18">
+  <img width="100%" src="https://ghchart.rshah.org/409ba5/harshnayan18" alt="Harsh Nayan's GitHub contribution graph" />
+</a>
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshnayan18&theme=tokyonight" alt="GitHub statistics" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshnayan18&theme=tokyonight" alt="Most used languages by commits" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=harshnayan18&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<p>
+  <a href="https://github.com/harshnayan18?tab=repositories">Explore repositories</a>
+  ·
+  <a href="https://github.com/harshnayan18?tab=overview">View contribution activity</a>
+</p>
 
 </div>
 
