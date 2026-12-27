@@ -110,7 +110,7 @@
    <path d="M24 53H190" stroke="#1c6f9d" stroke-width="4" stroke-opacity=".55"/>
    <path d="M24 53H135" stroke="#11d7ef" stroke-width="4"><animate attributeName="stroke-dasharray" values="20 180;130 180;75 180;20 180" dur="4s" repeatCount="indefinite"/></path>
   </g>
-  <g transform="translate(1080 207)">
+  <g transform="translate(1350 207)">
    <rect width="220" height="70" rx="13" fill="#071a36" fill-opacity=".99" stroke="#7653d8" stroke-width="2"/>
    <circle cx="28" cy="27" r="7" fill="#bd72ff"/>
    <text x="48" y="33" fill="#eee5ff" font-size="17" letter-spacing="2">MODEL CORE</text>
