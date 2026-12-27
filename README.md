@@ -51,6 +51,8 @@ I'm building a strong software engineering foundation while working toward AI/ML
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-2F6F9F?style=flat-square&logo=fastapi&logoColor=white)
 
 **Areas of focus:** Machine Learning · Data Analysis · Automation · Backend Engineering · Data Structures & Algorithms · System Design
 
