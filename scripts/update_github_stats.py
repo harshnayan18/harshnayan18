@@ -33,7 +33,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC,
                  orderBy: {field: PUSHED_AT, direction: DESC}) {
       nodes {
-        languages(first: 10, orderBy: SIZE) {
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
       }
