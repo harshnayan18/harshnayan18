@@ -69,8 +69,10 @@ These are selected projects I'm developing or exploring. I'll link individual re
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshnayan18&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshnayan18&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshnayan18&theme=tokyonight" alt="GitHub profile summary" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshnayan18&theme=tokyonight" alt="GitHub statistics" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshnayan18&theme=tokyonight" alt="Most used languages by commits" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=harshnayan18&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
@@ -80,7 +82,7 @@ These are selected projects I'm developing or exploring. I'll link individual re
 
 <div align="center">
 
-![Contribution snake](https://raw.githubusercontent.com/harshnayan18/harshnayan18/output/github-contribution-grid-snake.svg)
+<img width="100%" src="https://ghchart.rshah.org/409ba5/harshnayan18" alt="GitHub contribution chart" />
 
 </div>
 
