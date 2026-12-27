@@ -60,10 +60,10 @@ These are selected projects I'm developing or exploring. I'll link individual re
 
 | Project | Focus | Overview |
 |---|---|---|
-| **KashAI** | Personal AI assistant | Desktop-integrated assistant exploring voice interaction, local/cloud models and controlled desktop automation. |
+| **Kash** | Personal AI assistant | Desktop-integrated assistant exploring voice interaction, local/cloud models and controlled desktop automation. |
 | **PriceHawk** | Product intelligence | Modular product price-comparison and price-intelligence platform. |
 | **DocAuto** | Document automation | Desktop tool for organizing files and automating common document workflows. |
-| **Vyapaari+** | Business software | Business-management application covering products, inventory and business data workflows. |
+| **Kash Business** | Retail business software | Business platform focused on billing workflows, payment-history tracking and business operations. |
 
 ## GitHub analytics
 
